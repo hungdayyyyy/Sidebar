@@ -1,0 +1,44 @@
+/* ------------------------------------------- */
+/* --- CUSTOM STYLES FOR BOOTSTRAP INTEGRATION --- */
+/* ------------------------------------------- */
+
+/* Custom Menu Item Hover for non-selected items */
+.hover-bg-light:hover {
+    background-color: #f8f9fa !important; /* light */
+}
+
+/* Custom Menu Item Hover for selected items (optional dark mode effect) */
+.hover-bg-primary-dark:hover {
+    background-color: #0056b3 !important; /* dark blue */
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+/* Icon rotation transition */
+.icon-transition {
+    transition: transform 0.15s ease-in-out;
+    width: 1rem;
+    height: 1rem;
+    display: inline-block;
+}
+
+.rotate-90 {
+    transform: rotate(90deg);
+}
+
+/* ------------------------------------------- */
+/* --- TRANSITION STYLING --- */
+/* ------------------------------------------- */
+/* Được dùng trong MenuItem cho hiệu ứng mở/đóng */
+.expand-enter-active, .expand-leave-active {
+    transition: all 0.3s ease-in-out;
+    overflow: hidden;
+    max-height: 500px; /* Giá trị lớn để đảm bảo animation chạy */
+}
+.expand-enter, .expand-leave-to {
+    max-height: 0;
+    opacity: 0;
+    transform: translateY(-10px);
+}
